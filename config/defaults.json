@@ -1,0 +1,20 @@
+{
+  "theme": "dark",
+  "input_mode": "keyboard",
+  "chars_per_second": 10.0,
+  "initial_delay": 3.0,
+  "line_delay": 0.0,
+  "random_pause_enabled": true,
+  "random_pause_chance": 0.08,
+  "random_pause_min": 0.4,
+  "random_pause_max": 1.4,
+  "preserve_indentation": true,
+  "preserve_newlines": true,
+  "auto_indent_compensation": false,
+  "require_confirmation": true,
+  "show_activity_indicator": true,
+  "hide_to_tray_on_start": true,
+  "stop_shortcut": "esc",
+  "max_file_size_mb": 2,
+  "default_language": "python"
+}
